@@ -1,0 +1,10 @@
+^G:\.PROJECT\PHYSMASTER_LOCAL\CPP\CMAKELISTS.TXT
+setlocal
+D:\VS2022\1\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -SG:/.Project/physmaster_local/cpp -BG:/.Project/physmaster_local/build --check-stamp-file G:/.Project/physmaster_local/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

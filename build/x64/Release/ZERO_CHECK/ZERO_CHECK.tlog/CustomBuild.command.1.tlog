@@ -1,0 +1,10 @@
+^G:\.PROJECT\PHYSMASTER_LOCAL\BUILD\CMAKEFILES\33AB03960F0B5590724E75F13EE2481B\GENERATE.STAMP.RULE
+setlocal
+D:\VS2022\1\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -SG:/.Project/physmaster_local/cpp -BG:/.Project/physmaster_local/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file G:/.Project/physmaster_local/build/physengine_server.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

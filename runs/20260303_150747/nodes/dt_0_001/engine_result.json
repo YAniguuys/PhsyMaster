@@ -1,0 +1,13 @@
+{
+  "E0": 0.5,
+  "E_end": 0.5000000000000115,
+  "drift_max_abs": 1.5765166949677223e-14,
+  "dt": 0.001,
+  "dtype": "float64",
+  "kernel": "ho_energy_drift_rk4",
+  "omega": 1.0,
+  "runtime_ms": 2.2494,
+  "steps": 200000,
+  "v0": 0.0,
+  "x0": 1.0
+}

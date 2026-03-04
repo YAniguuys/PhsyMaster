@@ -1,0 +1,6 @@
+Good: float64 enforced; energy drift metric is grounded.
+If drift too large: decrease dt or use symplectic integrator.
+If runtime too slow: increase dt or reduce total time/steps.
+Evidence used: 1 RAG snippet(s).
+summary: drift_max_abs=4.420e-04, runtime_ms=0.011
+reward: 0.15045630596664067

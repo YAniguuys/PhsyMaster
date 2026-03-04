@@ -1,0 +1,19 @@
+{
+  "topic": "HO numerical verification",
+  "domain": "Classical mechanics / numerical methods",
+  "task_type": "EngineeringComputation",
+  "goal": "Please optimize HO dt and verify energy conservation.",
+  "constraints": [
+    "Use float64 only",
+    "Prefer stable numerical integration",
+    "Provide measurable verification metric: energy drift"
+  ],
+  "subtasks": [
+    {
+      "subtask_id": "S1",
+      "title": "Tune dt for HO RK4 energy drift",
+      "description": "Search dt candidates and choose one that minimizes energy drift with acceptable runtime.",
+      "expected_output": "Best dt and energy drift metrics"
+    }
+  ]
+}

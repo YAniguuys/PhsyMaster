@@ -1,0 +1,9 @@
+numpy
+pydantic>=2
+pyyaml
+rich
+typer
+orjson
+tenacity
+psutil
+httpx
